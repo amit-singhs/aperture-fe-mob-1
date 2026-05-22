@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Aperture",
+    "slug": "aperture-mobile",
+    "scheme": "aperture",
+    "version": "2.4.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0e1638"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.aperture.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0e1638"
+      },
+      "package": "com.aperture.mobile"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
